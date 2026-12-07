@@ -1,0 +1,4 @@
+// paint-fish-market.js — fish market painter with Mako
+import {PAL} from './palette.js';import {skyGrad,rain,stoneFloor,vignette,mothDraw,hasMoth,sign,woodPlanks} from './paint-helpers.js';
+import {drawMako} from './characters.js';
+export function paintFishMarket(ctx,view){const t=view.t;skyGrad(ctx);ctx.fillStyle='#7a3a4a';for(let i=0;i<4;i++){ctx.fillRect(60+i*310,220,270,26)}ctx.fillStyle=PAL.woodDark;ctx.fillRect(120,430,560,26);woodPlanks(ctx,120,456,560,90);ctx.fillStyle='#bcd6e8';for(let i=0;i<6;i++){ctx.beginPath();ctx.ellipse(170+i*85,500,28,10,0,0,7);ctx.fill()}drawMako(ctx,820,560,{frame:t});if(!view.state||!view.state.flags||!view.state.flags.tradedButton){ctx.fillStyle=PAL.teal;ctx.fillRect(300,408,34,44);ctx.fillStyle=PAL.gold;ctx.fillRect(310,398,14,12)}sign(ctx,640,180,'FISH MARKET',22);stoneFloor(ctx,620);if(hasMoth(view,'moth-fish-market'))mothDraw(ctx,180,240,t);rain(ctx,t,11);vignette(ctx)}

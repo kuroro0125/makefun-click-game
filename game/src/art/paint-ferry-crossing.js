@@ -1,0 +1,4 @@
+// paint-ferry-crossing.js — ferry crossing painter, on the water
+import {PAL} from './palette.js';import {skyGrad,rain,water,glow,vignette,flag} from './paint-helpers.js';
+import {drawBram,drawPippa} from './characters.js';
+export function paintFerryCrossing(ctx,view){const t=view.t;skyGrad(ctx);ctx.fillStyle=PAL.ink;ctx.beginPath();ctx.arc(1130,110,38,0,7);ctx.fill();ctx.fillStyle=PAL.paper;ctx.beginPath();ctx.arc(1130,110,34,0,7);ctx.fill();water(ctx,380,t,420);ctx.fillStyle=PAL.woodDark;ctx.beginPath();ctx.moveTo(180,560);ctx.lineTo(1100,560);ctx.lineTo(1000,680);ctx.lineTo(280,680);ctx.fill();ctx.fillStyle=PAL.wood;ctx.fillRect(180,530,920,34);drawBram(ctx,980,540,{frame:t});drawPippa(ctx,420,560,{frame:t});if(flag(view,'lanternLit'))glow(ctx,640,520,90);ctx.fillStyle=PAL.ink;ctx.fillRect(620,470,8,70);ctx.fillStyle=PAL.lampGlow;ctx.fillRect(608,448,32,26);rain(ctx,t,5);vignette(ctx)}

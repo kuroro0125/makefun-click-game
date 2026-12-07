@@ -1,0 +1,2 @@
+// palette.js — shared colour palette for Saltwharf
+export const PAL={ink:'#141c2e',sky:'#26355e',skyTop:'#1a2440',water:'#1f4d5a',waterHi:'#3d7a86',amber:'#ffb347',lampGlow:'#ffd98a',cloak:'#f2c230',cloakShade:'#c9930a',foxRed:'#d96f32',wood:'#6b4a2f',woodDark:'#4a3120',brick:'#8a4a3c',paper:'#e8dcc0',teal:'#2e7f76',moth:'#ffe9a8',rain:'rgba(180,200,235,0.35)',stone:'#5a6478',stoneDark:'#3a4258',roof:'#2c3a5e',gold:'#d9a441',white:'#f4f1e6',red:'#b8452e',green:'#4a7c59'};

@@ -1,0 +1,4 @@
+// paint-ending-dawn.js — dawn harbor square, golden ending painter
+import {PAL} from './palette.js';import {dawnSky,water,glow,vignette,sign} from './paint-helpers.js';
+import {drawPippa,drawBram,drawSef} from './characters.js';
+export function paintEndingDawn(ctx,view){const t=view.t;dawnSky(ctx);ctx.fillStyle='#f7d774';ctx.beginPath();ctx.arc(640,430,52,0,7);ctx.fill();glow(ctx,640,430,220,'rgba(255,190,90,.6)');water(ctx,540,t,260);ctx.fillStyle='#3a2c22';ctx.fillRect(0,470,1280,80);drawPippa(ctx,480,540,{frame:t});drawBram(ctx,700,540,{frame:t,scale:.9});drawSef(ctx,860,545,{scale:.9});ctx.fillStyle='#20293e';ctx.beginPath();ctx.moveTo(120,540);ctx.lineTo(300,540);ctx.lineTo(270,505);ctx.lineTo(150,505);ctx.fill();ctx.fillRect(200,440,8,66);ctx.fillStyle='#fff';ctx.beginPath();ctx.moveTo(208,442);ctx.lineTo(208,500);ctx.lineTo(258,500);ctx.fill();sign(ctx,640,140,'SALTWHARF — DAWN',20);vignette(ctx)}
